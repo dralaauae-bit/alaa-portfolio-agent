@@ -1,0 +1,4 @@
+Timestamp,Ticker,Alert Type,Price at Alert,Agent Message,My Decision,Amount Executed (AED),Reason / Notes
+2026-05-18 10:54:39,NBIS,ENTRY,$210.50,Entry alert triggered. Rule: Price entered approved entry zone,,,
+2026-05-18 10:54:42,RKLB,STOP,$91.00,STOP LOSS HIT. Rule: Hard stop level breached,,,
+2026-05-18 10:54:45,CCJ,TARGET,$172.00,Target zone reached. Rule: Target zone reached,,,
